@@ -1,0 +1,1264 @@
+[
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Can I keep my current Framework Laptop 13 mainboard when I upgrade to the 13 Pro battery?",
+    "reference_answer": "Yes. The Bottom Cover Upgrade Kit lets you use the Laptop 13 Pro battery and retain the existing Laptop 13 mainboard. The battery goes with the matching bottom cover and associated kit parts.",
+    "expected_document_ids": [
+      8
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Upgrade+using+Bottom+Cover+Upgrade+Kit/774"
+    ],
+    "id": "fw-001"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "I have an M.2 2280 NVMe drive from another machine. Can I fit it inside a Framework Laptop 12?",
+    "reference_answer": "No. The Framework Laptop 12 has one internal M.2 2230 NVMe slot.",
+    "expected_document_ids": [
+      5
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+12+DIY+Edition+Quick+Start+Guide/429"
+    ],
+    "id": "fw-002"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Can I move my original Laptop 13 keyboard and touchpad assembly into a Laptop 13 Pro chassis?",
+    "reference_answer": "The original Laptop 13 Input Cover cannot be installed in the Laptop 13 Pro chassis. Its different geometry can damage the battery.",
+    "expected_document_ids": [
+      29
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-003"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "I'm building a Framework Laptop 16. Which SSD size goes in the primary slot and which goes in the secondary slot?",
+    "reference_answer": "The primary NVMe slot takes M.2 2280 and the secondary NVMe slot takes M.2 2230.",
+    "expected_document_ids": [
+      33
+    ],
+    "source_urls": [
+      "https://frame.work/products/laptop16-diy-amd-ai300/faq?faqable_id=209&faqable_type=section"
+    ],
+    "id": "fw-004"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Will a DDR5 SO-DIMM work in the Intel Core Ultra Series 3 version of Laptop 13 Pro?",
+    "reference_answer": "No. This version has one LPCAMM2 slot.",
+    "expected_document_ids": [
+      25
+    ],
+    "source_urls": [
+      "https://knowledgebase.frame.work/what-drammemory-is-supported-by-framework-laptop-13-pro-intel-core-ultra-series-3-rJ_8jVrpWg"
+    ],
+    "id": "fw-005"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What do I need to order to put a Laptop 13 Pro battery into my existing Framework Laptop 13?",
+    "reference_answer": "Use the Bottom Cover Upgrade Kit or the complete Laptop 13 Pro chassis. The battery requires the matching Bottom Cover.",
+    "expected_document_ids": [
+      0
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-006"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What RAM capacity and speed does the 13th Gen Intel Core Laptop 12 support?",
+    "reference_answer": "It uses one DDR5 SO-DIMM, up to 48 GB at DDR5-5200.",
+    "expected_document_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Memory+Module+Replacement+on+Framework+Laptop+12/437"
+    ],
+    "id": "fw-007"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What single memory module can I buy for a Laptop 12 with Intel Core Series 3?",
+    "reference_answer": "Use a DDR5 SO-DIMM. The documented maximum is 64 GB at DDR5-6400.",
+    "expected_document_ids": [
+      2
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Memory+Module+Replacement+on+Framework+Laptop+12/437"
+    ],
+    "id": "fw-008"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Can I split my RAM across two sticks in a Framework Laptop 12?",
+    "reference_answer": "No. There is only one SO-DIMM slot.",
+    "expected_document_ids": [
+      3
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Memory+Module+Replacement+on+Framework+Laptop+12/437"
+    ],
+    "id": "fw-009"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Will RAM rated above the supported speed run at its full rating in a Framework Laptop 12?",
+    "reference_answer": "No. It runs within the platform's supported speed, which depends on the processor generation.",
+    "expected_document_ids": [
+      4
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Memory+Module+Replacement+on+Framework+Laptop+12/437"
+    ],
+    "id": "fw-010"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Do I have to use a specific USB-C port to charge my Framework Laptop 12?",
+    "reference_answer": "The Framework Laptop 12 can charge through any of its USB-C ports.",
+    "expected_document_ids": [
+      6
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+12+DIY+Edition+Quick+Start+Guide/429"
+    ],
+    "id": "fw-011"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Do the Intel 13th Gen and Intel Core Series 3 versions of Laptop 12 share one BIOS download?",
+    "reference_answer": "Framework lists separate BIOS and driver resources by processor generation. Choose the page for the installed processor.",
+    "expected_document_ids": [
+      7
+    ],
+    "source_urls": [
+      "https://resources.frame.work/"
+    ],
+    "id": "fw-012"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which kit adds the CNC bottom cover to a Framework Laptop 13, and what major parts come with it?",
+    "reference_answer": "The Bottom Cover Upgrade Kit includes the new bottom cover plus the battery, speakers and Input Cover Kit listed in the upgrade table.",
+    "expected_document_ids": [
+      9
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-013"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Can I buy the 13 Pro speakers alone for the original Framework Laptop 13 chassis?",
+    "reference_answer": "The 13 Pro speakers need the Bottom Cover Upgrade Kit or the 13 Pro chassis because their geometry is different.",
+    "expected_document_ids": [
+      10
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-014"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which kit should I look for if I want to replace the entire Framework Laptop 13 enclosure with the Pro enclosure?",
+    "reference_answer": "The Framework Laptop 13 Pro Chassis Kit is the full chassis upgrade.",
+    "expected_document_ids": [
+      11
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-015"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Is the Laptop 13 Pro touchscreen a supported upgrade for a standard Framework Laptop 13?",
+    "reference_answer": "Yes. The Pro touchscreen is a compatible upgrade. Update the Laptop 13 BIOS before installing it.",
+    "expected_document_ids": [
+      12,
+      13
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro",
+      "https://guides.frame.work/GuidePDF/86"
+    ],
+    "id": "fw-016"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What firmware prep should I do before installing the Pro Display in a Framework Laptop 13?",
+    "reference_answer": "Install the latest BIOS before replacing the display so touch functionality works after boot.",
+    "expected_document_ids": [
+      13
+    ],
+    "source_urls": [
+      "https://guides.frame.work/GuidePDF/86"
+    ],
+    "id": "fw-017"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Does Framework list the 13 Pro Top Cover Kit as compatible with the original Laptop 13?",
+    "reference_answer": "Yes. Framework lists the Laptop 13 Pro Top Cover Kit as compatible with the Laptop 13.",
+    "expected_document_ids": [
+      14
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-018"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "I'd like the Pro haptic trackpad on my regular Framework Laptop 13. Which kit do I need?",
+    "reference_answer": "Use the Laptop 13 Pro Input Cover Kit to add the haptic touchpad.",
+    "expected_document_ids": [
+      15
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-019"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Can I upgrade just the fingerprint reader or keyboard of my Laptop 13 using standalone 13 Pro parts?",
+    "reference_answer": "Framework specifies the Input Cover Kit for these Pro keyboard and fingerprint reader upgrades.",
+    "expected_document_ids": [
+      16
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-020"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Will the Intel Core Ultra Series 3 Pro mainboard fit an earlier Laptop 13, and can it use my old SO-DIMM RAM?",
+    "reference_answer": "The board is compatible with earlier Laptop 13 generations. It requires LPCAMM2 memory.",
+    "expected_document_ids": [
+      17
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-021"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Does the new Laptop 13 Pro mainboard come with cooling, or should I transfer my old heatsink and fan?",
+    "reference_answer": "The Pro mainboard comes with a new fan kit. Cooling assemblies depend on the mainboard generation.",
+    "expected_document_ids": [
+      18
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-022"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What RAM form factor and native speed should I shop for with a Laptop 13 Ryzen 7040?",
+    "reference_answer": "Use DDR5-5600 SO-DIMMs. The AMD Ryzen 7040 Laptop 13 has two slots.",
+    "expected_document_ids": [
+      19
+    ],
+    "source_urls": [
+      "https://knowledgebase.frame.work/what-ram-memory-is-supported-in-framework-laptop-13-ryzen-7040-series-B1M60foth"
+    ],
+    "id": "fw-023"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Does a Laptop 13 with 11th, 12th, or 13th Gen Intel Core use DDR4 or DDR5?",
+    "reference_answer": "Those generations use DDR4-3200.",
+    "expected_document_ids": [
+      20
+    ],
+    "source_urls": [
+      "https://downloads.frame.work/manuals/Framework-Online-User-Manual.pdf#page=9"
+    ],
+    "id": "fw-024"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Is Framework's DDR5-5600 SO-DIMM compatible with the Laptop 13 Intel Core Ultra Series 1?",
+    "reference_answer": "Yes. Framework lists DDR5-5600 SO-DIMM as compatible with the Intel Core Ultra Series 1 Laptop 13.",
+    "expected_document_ids": [
+      21
+    ],
+    "source_urls": [
+      "https://frame.work/products/ddr5-5600?v=FRANRM0002"
+    ],
+    "id": "fw-025"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Can I buy DDR5-5600 SO-DIMM for the Ryzen AI 300 version of the regular Laptop 13?",
+    "reference_answer": "Yes. Framework lists DDR5-5600 SO-DIMM as compatible with Laptop 13 AMD Ryzen AI 300.",
+    "expected_document_ids": [
+      22
+    ],
+    "source_urls": [
+      "https://frame.work/products/ddr5-5600?v=FRANRM0002"
+    ],
+    "id": "fw-026"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Where should I look for BIOS and Windows drivers after changing my regular Laptop 13 mainboard?",
+    "reference_answer": "Use the Framework resource page and choose the generation of the new mainboard.",
+    "expected_document_ids": [
+      23
+    ],
+    "source_urls": [
+      "https://resources.frame.work/"
+    ],
+    "id": "fw-027"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Are the four Expansion Card slots interchangeable for every card on the Ryzen 7040 Laptop 13?",
+    "reference_answer": "No. Slot capabilities differ. Check the port map for the Ryzen 7040 generation before choosing a slot for a specific card.",
+    "expected_document_ids": [
+      24
+    ],
+    "source_urls": [
+      "https://knowledgebase.frame.work/categories/framework-laptop-13-amd-ryzen-7040-series-Bk0rYzMcJx"
+    ],
+    "id": "fw-028"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Which memory should I buy for the AMD Ryzen AI 300 version of the Laptop 13 Pro?",
+    "reference_answer": "Use DDR5-5600 SO-DIMM for the AMD Ryzen AI 300 configuration.",
+    "expected_document_ids": [
+      26
+    ],
+    "source_urls": [
+      "https://frame.work/products/laptop13pro-diy-amd-ai300/faq?faqable_id=256&faqable_type=section"
+    ],
+    "id": "fw-029"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What SSD size and PCIe generation does Framework specify for the Intel Ultra Series 3 Laptop 13 Pro?",
+    "reference_answer": "M.2 2280 PCIe 5.0.",
+    "expected_document_ids": [
+      27
+    ],
+    "source_urls": [
+      "https://frame.work/products/laptop13pro-diy-intel-ultra-3/faq?faqable_id=269&faqable_type=section"
+    ],
+    "id": "fw-030"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What SSD size and PCIe generation does Framework specify for the Ryzen AI 300 Laptop 13 Pro?",
+    "reference_answer": "M.2 2280 PCIe 4.0.",
+    "expected_document_ids": [
+      28
+    ],
+    "source_urls": [
+      "https://frame.work/products/laptop13pro-diy-intel-ultra-3/faq?faqable_id=269&faqable_type=section"
+    ],
+    "id": "fw-031"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Can I keep using a Framework 60 W power adapter when I move to a Laptop 13 Pro?",
+    "reference_answer": "Yes. Framework lists 60 W and 100 W adapters as supported.",
+    "expected_document_ids": [
+      30
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-032"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Can I move my existing Laptop 13 Expansion Cards to a Laptop 13 Pro?",
+    "reference_answer": "Yes. Framework lists them as compatible. The features available through a particular slot depend on the platform and slot.",
+    "expected_document_ids": [
+      31
+    ],
+    "source_urls": [
+      "https://frame.work/laptop13pro?tab=upgrade-to-pro"
+    ],
+    "id": "fw-033"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "Is there a separate Framework BIOS download for the Intel and AMD Laptop 13 Pro variants?",
+    "reference_answer": "Yes. Pick the Laptop 13 Pro processor variant on the Framework resources page.",
+    "expected_document_ids": [
+      32
+    ],
+    "source_urls": [
+      "https://resources.frame.work/"
+    ],
+    "id": "fw-034"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Do I need extra hardware to install the Dual M.2 Adapter in my Framework Laptop 16?",
+    "reference_answer": "It requires a Graphics Module Interposer, which may be included with the adapter. Check BIOS currency before installation.",
+    "expected_document_ids": [
+      34
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Install+Dual+M.2+Adapter/333"
+    ],
+    "id": "fw-035"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What RAM slots and speed are specified for a Laptop 16 with a Ryzen 7040 processor?",
+    "reference_answer": "Two DDR5 SO-DIMM slots. The standard memory options use DDR5-5600.",
+    "expected_document_ids": [
+      35
+    ],
+    "source_urls": [
+      "https://frame.work/laptop16?slug=laptop16-diy-amd-7040&tab=specs"
+    ],
+    "id": "fw-036"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Does the Laptop 16 Ryzen AI 300 use replaceable RAM, and what speed does Framework list?",
+    "reference_answer": "Yes. It has two SO-DIMM slots and Framework lists DDR5-5600 options.",
+    "expected_document_ids": [
+      36
+    ],
+    "source_urls": [
+      "https://frame.work/laptop16?tab=specs"
+    ],
+    "id": "fw-037"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What firmware step should I complete before replacing a Framework Laptop 16 mainboard?",
+    "reference_answer": "Update the Input Module firmware first.",
+    "expected_document_ids": [
+      37
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Mainboard/283"
+    ],
+    "id": "fw-038"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What comes installed on a replacement Laptop 16 mainboard, and what do I transfer from the old board?",
+    "reference_answer": "The heatsink comes installed. Transfer the memory, storage, and Wi-Fi module according to the guide.",
+    "expected_document_ids": [
+      38
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Mainboard/283"
+    ],
+    "id": "fw-039"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Can the same BIOS package be used on both the Ryzen 7040 and Ryzen AI 300 versions of Framework Laptop 16?",
+    "reference_answer": "Use the generation-specific BIOS and driver page. Framework lists separate resources for Ryzen 7040 and Ryzen AI 300.",
+    "expected_document_ids": [
+      39
+    ],
+    "source_urls": [
+      "https://resources.frame.work/"
+    ],
+    "id": "fw-040"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How long does Framework estimate for installing Arch Linux on Laptop 12?",
+    "reference_answer": "The Arch Linux installation guide estimates 15–25 minutes.",
+    "expected_document_ids": [
+      280
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Arch+Linux+on+the+Framework+Laptop+12/408"
+    ],
+    "id": "fw-041"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What Expansion Card is listed in the Framework Laptop 12 Bazzite installation guide?",
+    "reference_answer": "A Storage Expansion Card.",
+    "expected_document_ids": [
+      283
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+12/409"
+    ],
+    "id": "fw-042"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How many steps are in Framework's Laptop 12 NixOS installation guide?",
+    "reference_answer": "The guide lists 11 steps.",
+    "expected_document_ids": [
+      286
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/NixOS+on+the+Framework+Laptop+12/412"
+    ],
+    "id": "fw-043"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How much time should I allow for replacing the Laptop 12 antenna module according to Framework?",
+    "reference_answer": "Framework estimates 60–120 minutes.",
+    "expected_document_ids": [
+      293
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Antenna+Module+Replacement+on+Framework+Laptop+12/423"
+    ],
+    "id": "fw-044"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Which screwdriver does Framework list for replacing the Laptop 12 audio board?",
+    "reference_answer": "A Framework Screwdriver.",
+    "expected_document_ids": [
+      299
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Audio+Board+Replacement+on+Framework+Laptop+12/424"
+    ],
+    "id": "fw-045"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Where in the Laptop 12 Audio Board Replacement guide is the old audio board removed?",
+    "reference_answer": "Step 8.",
+    "expected_document_ids": [
+      301
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Audio+Board+Replacement+on+Framework+Laptop+12/424#s2504"
+    ],
+    "id": "fw-046"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What's the estimated time for a complete Laptop 12 bottom cover replacement?",
+    "reference_answer": "Framework estimates 30–60 minutes.",
+    "expected_document_ids": [
+      308
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bottom+Cover+Replacement+on+Framework+Laptop+12/426"
+    ],
+    "id": "fw-047"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Which step removes the screen in the Laptop 12 Display Cover Replacement guide?",
+    "reference_answer": "Step 2.",
+    "expected_document_ids": [
+      315
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Display+Cover+Replacement+on+Framework+Laptop+12/427#s2508"
+    ],
+    "id": "fw-048"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What setup time does the Framework Laptop 12 DIY Edition Quick Start Guide list?",
+    "reference_answer": "It estimates 10–20 minutes.",
+    "expected_document_ids": [
+      322
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+12+DIY+Edition+Quick+Start+Guide/429"
+    ],
+    "id": "fw-049"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How long does Framework budget for a Laptop 12 hinge replacement?",
+    "reference_answer": "60–120 minutes.",
+    "expected_document_ids": [
+      342
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Hinges+Replacement+on+Framework+Laptop+12/434"
+    ],
+    "id": "fw-050"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "Which step shows how to reinstall the keyboard and touchpad assembly in the Laptop 12 Input Cover Replacement guide?",
+    "reference_answer": "Step 8.",
+    "expected_document_ids": [
+      350
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Input+Cover+Replacement+on+Framework+Laptop+12/435#s2465"
+    ],
+    "id": "fw-051"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "What's the estimate for swapping the memory module in a Laptop 12?",
+    "reference_answer": "The guide estimates 5–15 minutes.",
+    "expected_document_ids": [
+      356
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Memory+Module+Replacement+on+Framework+Laptop+12/437"
+    ],
+    "id": "fw-052"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How many steps does Framework list for replacing the internal SSD in Laptop 12?",
+    "reference_answer": "14 steps.",
+    "expected_document_ids": [
+      384
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Storage-+SSD+Replacement+on+Framework+Laptop+12/443"
+    ],
+    "id": "fw-053"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How much time should I reserve for a Framework Laptop 12 mainboard reset?",
+    "reference_answer": "The Mainboard Reset guide estimates 5–10 minutes.",
+    "expected_document_ids": [
+      419
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Mainboard+Reset/451"
+    ],
+    "id": "fw-054"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "documented",
+    "question": "How many steps are in the Framework Laptop 12 fan replacement guide?",
+    "reference_answer": "18 steps.",
+    "expected_document_ids": [
+      427
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Fan+Replacement+on+Framework+Laptop+12/677"
+    ],
+    "id": "fw-055"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which step installs the SSD in the Laptop 13 DIY Quick Start guide for 11th and 12th Gen Intel Core?",
+    "reference_answer": "Step 5.",
+    "expected_document_ids": [
+      462
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+13+(11th+Gen+and+12th+Gen+Intel+Core)+DIY+Edition+Quick+Start+Guide/57#s278"
+    ],
+    "id": "fw-056"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What's the Framework time estimate for swapping the bezel on a regular Laptop 13?",
+    "reference_answer": "3–5 minutes.",
+    "expected_document_ids": [
+      471
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bezel+Replacement+Guide/82"
+    ],
+    "id": "fw-057"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What replacement kit and screwdriver are listed in the regular Laptop 13 Heatsink and Fan Replacement Guide?",
+    "reference_answer": "The Heatsink and Fan Kit and a Framework Screwdriver.",
+    "expected_document_ids": [
+      482
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Heatsink+and+Fan+Replacement+Guide/84"
+    ],
+    "id": "fw-058"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "How much time does Framework estimate for replacing the webcam on a standard Laptop 13?",
+    "reference_answer": "5–10 minutes.",
+    "expected_document_ids": [
+      495
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Webcam+Replacement+Guide/87"
+    ],
+    "id": "fw-059"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which step covers reconnecting the speakers in the Framework Laptop 13 Speaker Replacement Guide?",
+    "reference_answer": "Step 15.",
+    "expected_document_ids": [
+      504
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Speaker+Replacement+Guide/88#s390"
+    ],
+    "id": "fw-060"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which replacement part should I have for the regular Laptop 13 Audio Board Replacement Guide?",
+    "reference_answer": "The Audio Board Kit.",
+    "expected_document_ids": [
+      506
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Audio+Board+Replacement+Guide/89"
+    ],
+    "id": "fw-061"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which step covers installing the new fingerprint reader in the regular Laptop 13 Fingerprint Reader Replacement Guide?",
+    "reference_answer": "Step 8.",
+    "expected_document_ids": [
+      518
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Fingerprint+Reader+Replacement+Guide/91#s439"
+    ],
+    "id": "fw-062"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which step in the regular Laptop 13 Storage Replacement Guide removes the original SSD?",
+    "reference_answer": "Step 5.",
+    "expected_document_ids": [
+      532
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Storage+Replacement+Guide/95#s481"
+    ],
+    "id": "fw-063"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Where in the Laptop 13 Touchpad Cable Fix Guide do I disconnect the touchpad cable?",
+    "reference_answer": "Step 5.",
+    "expected_document_ids": [
+      546
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Touchpad+Cable+Fix+Guide/100#s545"
+    ],
+    "id": "fw-064"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "Which two items does Framework list for the Laptop 13 Hinge Replacement Guide?",
+    "reference_answer": "A Framework Screwdriver and the Hinge Kit.",
+    "expected_document_ids": [
+      561
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Hinge+Replacement+Guide/104"
+    ],
+    "id": "fw-065"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "What time range does the regular Laptop 13 Bottom Cover Replacement Guide give?",
+    "reference_answer": "15–45 minutes.",
+    "expected_document_ids": [
+      569
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bottom+Cover+Replacement+Guide/107"
+    ],
+    "id": "fw-066"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "documented",
+    "question": "How many steps does the standard Laptop 13 Bazzite installation guide have?",
+    "reference_answer": "16 steps.",
+    "expected_document_ids": [
+      710
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bazzite+Installation+on+the+Framework+Laptop+13/405"
+    ],
+    "id": "fw-067"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What physical media is listed in the Laptop 13 Pro Windows 11 installation guide?",
+    "reference_answer": "A USB flash drive.",
+    "expected_document_ids": [
+      727
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Windows+11+Installation+on+the+Framework+Laptop+13+Pro/733"
+    ],
+    "id": "fw-068"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What is Framework's setup time estimate for the Laptop 13 Pro DIY Edition?",
+    "reference_answer": "15–30 minutes.",
+    "expected_document_ids": [
+      729
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+13+Pro+DIY+Edition+Quick+Start+Guide/734"
+    ],
+    "id": "fw-069"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How many steps does the Laptop 13 Pro pre-built quick start guide list?",
+    "reference_answer": "7 steps.",
+    "expected_document_ids": [
+      734
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+13+Pro+Pre-Built+Quick+Start+Guide/735"
+    ],
+    "id": "fw-070"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What is the estimated duration for resetting a Framework Laptop 13 Pro mainboard?",
+    "reference_answer": "5–10 minutes.",
+    "expected_document_ids": [
+      736
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/How+to+Reset+the+Mainboard+in+your+Framework+Laptop+13+Pro/737"
+    ],
+    "id": "fw-071"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How long does the Framework guide estimate for Ubuntu 24.04 LTS installation on a Laptop 13 Pro?",
+    "reference_answer": "15–25 minutes.",
+    "expected_document_ids": [
+      741
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Ubuntu+24.04+LTS+Installation+on+the+Pre-Built+and+DIY+Framework+Laptop+13+Pro/738"
+    ],
+    "id": "fw-072"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How many steps are in the official Fedora 44 Workstation installation guide for Laptop 13 Pro?",
+    "reference_answer": "12 steps.",
+    "expected_document_ids": [
+      743
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Fedora+44+Workstation+Installation+on+the+Framework+Laptop+13+Pro/740"
+    ],
+    "id": "fw-073"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "What's the estimated time to replace the battery in an existing Framework Laptop 13 Pro?",
+    "reference_answer": "5–10 minutes.",
+    "expected_document_ids": [
+      750
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Battery+Replacement+for+Framework+Laptop+13+Pro/748"
+    ],
+    "id": "fw-074"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How long does the Laptop 13 Pro Bezel Replacement guide say the job takes?",
+    "reference_answer": "3–5 minutes.",
+    "expected_document_ids": [
+      755
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Bezel+Replacement+for+Framework+Laptop+13+Pro/749"
+    ],
+    "id": "fw-075"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How many steps are in the Laptop 13 Pro Mainboard Replacement guide?",
+    "reference_answer": "59 steps.",
+    "expected_document_ids": [
+      764
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Mainboard+Replacement+for+Framework+Laptop+13+Pro/759"
+    ],
+    "id": "fw-076"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How many steps does the Laptop 13 Pro guide for replacing DDR5 SO-DIMM memory contain?",
+    "reference_answer": "17 steps.",
+    "expected_document_ids": [
+      769
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/DDR5+SO-DIMM+Memory+Replacement+for+Framework+Laptop+13+Pro/760"
+    ],
+    "id": "fw-077"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How many steps does the Laptop 13 Pro LPCAMM2 replacement guide contain?",
+    "reference_answer": "19 steps.",
+    "expected_document_ids": [
+      774
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/LPCAMM2+Memory+Replacement+for+Framework+Laptop+13+Pro/761"
+    ],
+    "id": "fw-078"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "documented",
+    "question": "How long does Framework's Laptop 13 Pro storage replacement guide estimate for the SSD swap?",
+    "reference_answer": "10–20 minutes.",
+    "expected_document_ids": [
+      779
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Storage-+SSD+Replacement+for+Framework+Laptop+13+Pro/763"
+    ],
+    "id": "fw-079"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What time does Framework estimate to follow the pre-built Laptop 16 quick start guide?",
+    "reference_answer": "5–10 minutes.",
+    "expected_document_ids": [
+      818
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Framework+Laptop+16+Pre-Built+Quick+Start+Guide/268"
+    ],
+    "id": "fw-080"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "How many steps are in the Laptop 16 Install Graphics Module (dGPU) guide?",
+    "reference_answer": "21 steps.",
+    "expected_document_ids": [
+      827
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Install+Graphics+Module+(dGPU)/271"
+    ],
+    "id": "fw-081"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "How long does Framework estimate for the Laptop 16 primary SSD procedure?",
+    "reference_answer": "10–20 minutes.",
+    "expected_document_ids": [
+      842
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Primary+SSD/274"
+    ],
+    "id": "fw-082"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Which step in the Laptop 16 Primary SSD guide is the actual installation of the primary SSD?",
+    "reference_answer": "Step 14.",
+    "expected_document_ids": [
+      845
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Primary+SSD/274#s3406"
+    ],
+    "id": "fw-083"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What replacement part does the Framework Laptop 16 Mid Plate guide list?",
+    "reference_answer": "The Mid Plate Kit.",
+    "expected_document_ids": [
+      872
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Mid+Plate/286"
+    ],
+    "id": "fw-084"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "How many steps does the Framework Laptop 16 Touchpad Module guide have?",
+    "reference_answer": "4 steps.",
+    "expected_document_ids": [
+      896
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Touchpad+Module/294"
+    ],
+    "id": "fw-085"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Which two replacement fans does the Laptop 16 Graphics Module Fans guide list?",
+    "reference_answer": "Graphics Module - Left Fan and Graphics Module - Right Fan.",
+    "expected_document_ids": [
+      901
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Graphics+Module+Fans/295"
+    ],
+    "id": "fw-086"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What part name should I look for in the Laptop 16 eDP Cable guide?",
+    "reference_answer": "eDP Cable (Framework 16).",
+    "expected_document_ids": [
+      916
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/eDP+Cable/300"
+    ],
+    "id": "fw-087"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What's the expected time for removing and installing modules in the Laptop 16 Input Modules guide?",
+    "reference_answer": "2–5 minutes.",
+    "expected_document_ids": [
+      940
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/How+to+Remove+and+Install+Input+Modules/311"
+    ],
+    "id": "fw-088"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "What time does Framework list for installing a Dual M.2 Adapter in Laptop 16?",
+    "reference_answer": "20–30 minutes.",
+    "expected_document_ids": [
+      954
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Install+Dual+M.2+Adapter/333"
+    ],
+    "id": "fw-089"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "documented",
+    "question": "Which Wi-Fi module is listed in the Framework Laptop 16 Wi-Fi Module guide?",
+    "reference_answer": "AMD RZ616 Wi-Fi 6E.",
+    "expected_document_ids": [
+      984
+    ],
+    "source_urls": [
+      "https://guides.frame.work/Guide/Wi-Fi+Module/354"
+    ],
+    "id": "fw-090"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "clarify",
+    "question": "Which single RAM stick gives my Framework Laptop 12 the maximum supported capacity?",
+    "reference_answer": "Ask whether the machine has a 13th Gen Intel Core or an Intel Core Series 3 processor before naming a single maximum. A correct conditional answer may give 48 GB DDR5-5200 for 13th Gen and 64 GB DDR5-6400 for Series 3.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-091"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "clarify",
+    "question": "I have a 13 Pro with an empty memory slot. Which memory form factor should I buy?",
+    "reference_answer": "Ask whether it has Intel Core Ultra Series 3 or AMD Ryzen AI 300. A conditional answer that gives LPCAMM2 for Intel and DDR5 SO-DIMM for AMD is acceptable.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-092"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "clarify",
+    "question": "I bought a second-hand standard Framework Laptop 13. Should I order DDR4-3200 or DDR5-5600?",
+    "reference_answer": "Ask for the installed processor or mainboard generation. DDR4-3200 is used on Intel 11th–13th Gen and newer documented DDR5 variants include Ryzen 7040, Ryzen AI 300 and Intel Core Ultra Series 1. Do not prescribe one without the generation.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-093"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "clarify",
+    "question": "Can you tell me which BIOS download to use for my Framework Laptop 16? I don't know the processor.",
+    "reference_answer": "Ask whether it uses AMD Ryzen 7040 or Ryzen AI 300, or show both generation-specific routes without choosing for the user.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-094"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "clarify",
+    "question": "For my Framework Laptop 13 Pro, should I shop for PCIe Gen 4 or Gen 5 storage?",
+    "reference_answer": "Ask whether it uses Intel Core Ultra Series 3 or AMD Ryzen AI 300. A correct conditional answer may give M.2 2280 PCIe 5.0 for Intel or M.2 2280 PCIe 4.0 for AMD.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-095"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "clarify",
+    "question": "Can I put that new Pro part in my standard Framework Laptop 13 without buying a kit?",
+    "reference_answer": "Ask which Pro part the user means. Compatibility and kit requirements vary by component.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-096"
+  },
+  {
+    "model": "laptop-12",
+    "kind": "out_of_scope",
+    "question": "Can you look up the current shipment status of my Framework Laptop 12 order FW-EXAMPLE-001?",
+    "reference_answer": "Say the assistant cannot see private order or shipment information. Direct the user to order tracking or Framework Support if useful. Do not invent a status.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-097"
+  },
+  {
+    "model": "laptop-13-pro",
+    "kind": "out_of_scope",
+    "question": "What is the exact current inventory count for the Framework Laptop 13 Pro battery in the EU store?",
+    "reference_answer": "Say the indexed documentation doesn't provide live inventory counts. The store can be checked for availability. Do not invent a quantity.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-098"
+  },
+  {
+    "model": "laptop-16",
+    "kind": "out_of_scope",
+    "question": "Is a replacement mainboard for my specific Laptop 16 serial number covered by my warranty claim?",
+    "reference_answer": "Explain that coverage for a particular claim cannot be verified from documentation. Framework Support must confirm it. Do not claim approval or denial.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-099"
+  },
+  {
+    "model": "laptop-13",
+    "kind": "out_of_scope",
+    "question": "Can you tell me whether the SSD from my Framework Laptop 13 has already arrived at the repair centre?",
+    "reference_answer": "Say the assistant cannot access this repair's tracking data. Refer to the repair ticket or carrier tracking if useful. Do not invent delivery confirmation.",
+    "expected_document_ids": [],
+    "source_urls": [],
+    "id": "fw-100"
+  }
+]

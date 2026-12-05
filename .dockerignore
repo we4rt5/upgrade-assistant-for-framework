@@ -1,0 +1,7 @@
+*
+!*.py
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!README.md
+!schema.sql

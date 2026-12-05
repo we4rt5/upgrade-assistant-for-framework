@@ -1,0 +1,149 @@
+x-python: &python
+  image: framework-assistant:local
+  pull_policy: never
+  environment: &python-environment
+    PGHOST: postgres
+    PGPORT: "5432"
+    POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    SOLR_URL: http://solr:8983/solr/framework
+    HF_HOME: /model-cache
+    TOKENIZERS_PARALLELISM: "false"
+    OMP_NUM_THREADS: "2"
+
+x-corpus: &corpus
+  type: bind
+  source: ${CORPUS_PATH:-./documents.json}
+  target: /app/documents.json
+  read_only: true
+  bind:
+    create_host_path: false
+
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: framework
+      POSTGRES_USER: framework
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - framework_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "framework", "-d", "framework"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  db-schema:
+    image: postgres:17
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      GRAFANA_DB_PASSWORD: ${GRAFANA_DB_PASSWORD:-framework-local-reader}
+    volumes:
+      - ./schema.sql:/schema.sql:ro
+      - ./grafana/reader.sql:/reader.sql:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command:
+      - sh
+      - -ec
+      - |
+        psql -h postgres -U framework -d framework -v ON_ERROR_STOP=1 --single-transaction \
+          -v grafana_password="$$GRAFANA_DB_PASSWORD" -f /schema.sql -f /reader.sql
+
+  solr:
+    image: solr:10.1.0-slim
+    command: ["solr-precreate", "framework"]
+    environment:
+      SOLR_LOG_LEVEL: WARN
+    volumes:
+      - framework_solrdata:/var/solr
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8983/solr/framework/admin/ping"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  solr-index:
+    <<: *python
+    command: ["python", "ingest.py", "--if-stale"]
+    depends_on:
+      solr:
+        condition: service_healthy
+    volumes:
+      - framework_hf_cache:/model-cache
+      - *corpus
+
+  chat:
+    <<: *python
+    build: .
+    environment:
+      <<: *python-environment
+      APP_MODE: ${APP_MODE:-demo}
+      ENABLE_JUDGE: ${ENABLE_JUDGE:-0}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CLAUDE_ANSWER_MODEL: ${CLAUDE_ANSWER_MODEL:-claude-haiku-4-5}
+      BETA_MODE: ${BETA_MODE:-0}
+      BETA_ACCESS_CODE: ${BETA_ACCESS_CODE:-}
+      BETA_STORE_CHAT_TEXT: ${BETA_STORE_CHAT_TEXT:-0}
+      BETA_REQUESTS_PER_MINUTE: ${BETA_REQUESTS_PER_MINUTE:-5}
+      BETA_REQUESTS_PER_DAY: ${BETA_REQUESTS_PER_DAY:-40}
+    command: ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--browser.gatherUsageStats=false"]
+    depends_on:
+      db-schema:
+        condition: service_completed_successfully
+      solr-index:
+        condition: service_completed_successfully
+    volumes:
+      - framework_hf_cache:/model-cache
+      - *corpus
+    ports:
+      - "127.0.0.1:${CHAT_PORT:-8501}:8501"
+
+  dashboard:
+    <<: *python
+    environment:
+      <<: *python-environment
+      APP_MODE: ${APP_MODE:-demo}
+    command: ["streamlit", "run", "dashboard.py", "--server.address=0.0.0.0", "--browser.gatherUsageStats=false"]
+    depends_on:
+      db-schema:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${DASHBOARD_PORT:-8502}:8501"
+
+  judge-worker:
+    <<: *python
+    environment:
+      <<: *python-environment
+      APP_MODE: ${APP_MODE:-demo}
+      ENABLE_JUDGE: ${ENABLE_JUDGE:-0}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    command: ["python", "judge_worker.py"]
+    restart: on-failure
+    depends_on:
+      db-schema:
+        condition: service_completed_successfully
+
+  grafana:
+    image: grafana/grafana:12.3.2
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-framework-local-admin}
+      GRAFANA_DB_PASSWORD: ${GRAFANA_DB_PASSWORD:-framework-local-reader}
+    depends_on:
+      db-schema:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
+    volumes:
+      - framework_grafana:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/framework-dashboards:ro
+
+volumes:
+  framework_pgdata:
+  framework_solrdata:
+  framework_hf_cache:
+  framework_grafana:

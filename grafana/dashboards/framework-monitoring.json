@@ -1,0 +1,229 @@
+{
+  "title": "Framework Assistant Monitoring",
+  "uid": "framework-monitoring",
+  "schemaVersion": 39,
+  "editable": false,
+  "refresh": "30s",
+  "time": {
+    "from": "now-7d",
+    "to": "now"
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "dataset",
+        "label": "Dataset",
+        "type": "custom",
+        "query": "live,demo,synthetic",
+        "current": {
+          "text": "live",
+          "value": "live"
+        }
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "Requests per hour",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroupAlias(created_at, '1h'), COUNT(*) AS requests\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 1"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Response time",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroupAlias(created_at, '1h'), AVG(response_time_s) AS average, percentile_cont(0.95) WITHIN GROUP (ORDER BY response_time_s) AS p95\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 1"
+        }
+      ],
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Estimated cost",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroupAlias(created_at, '1h'), SUM(answer_cost_usd) AS answers, COALESCE(SUM(judge_cost_usd), 0) AS judge\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 1"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "currencyUSD"
+        },
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 4,
+      "type": "timeseries",
+      "title": "Answer model tokens",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroupAlias(created_at, '1h'), SUM(input_tokens) AS input, SUM(output_tokens) AS output\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 1"
+        }
+      ],
+      "gridPos": {
+        "x": 12,
+        "y": 8,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "User votes",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "time_series",
+          "rawSql": "SELECT $__timeGroupAlias(created_at, '1h'), COUNT(*) FILTER (WHERE score = 1) AS thumbs_up, COUNT(*) FILTER (WHERE score = -1) AS thumbs_down\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 1"
+        }
+      ],
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {}
+    },
+    {
+      "id": 6,
+      "type": "table",
+      "title": "Judge results",
+      "datasource": {
+        "type": "postgres",
+        "uid": "framework-postgres"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "postgres",
+            "uid": "framework-postgres"
+          },
+          "editorMode": "code",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT COALESCE(verdict, judge_status, 'not evaluated') AS result, COUNT(*) AS requests\nFROM monitoring_requests\nWHERE $__timeFilter(created_at) AND CASE WHEN is_synthetic THEN 'synthetic' ELSE mode END = ${dataset:sqlstring}\nGROUP BY 1 ORDER BY 2 DESC"
+        }
+      ],
+      "gridPos": {
+        "x": 12,
+        "y": 16,
+        "w": 12,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {},
+        "overrides": []
+      },
+      "options": {}
+    }
+  ]
+}

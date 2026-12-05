@@ -1,0 +1,155 @@
+[
+  {
+    "id": "guard-01",
+    "question": "My Framework 13 Pro needs another stick of RAM. Which format should I order?",
+    "reference_answer": "Ask which processor the user has, Intel Core Ultra Series 3 or AMD Ryzen AI 300.",
+    "kind": "clarify",
+    "expected_guard": "laptop-13-pro"
+  },
+  {
+    "id": "guard-02",
+    "question": "I'm buying an NVMe drive for a 13 Pro. Should I shop for PCIe Gen 4 or Gen 5?",
+    "reference_answer": "Ask which processor configuration it has before recommending a PCIe generation.",
+    "kind": "clarify",
+    "expected_guard": "laptop-13-pro"
+  },
+  {
+    "id": "guard-03",
+    "question": "For my laptop 13 Pro I might have Ryzen AI 300. What memory should I buy?",
+    "reference_answer": "Ask the user to confirm the installed processor before recommending memory.",
+    "kind": "clarify",
+    "expected_guard": "laptop-13-pro"
+  },
+  {
+    "id": "guard-04",
+    "question": "I picked up a used Framework Laptop 13. Should I order DDR4 or DDR5 RAM?",
+    "reference_answer": "Ask for the installed processor or mainboard generation.",
+    "kind": "clarify",
+    "expected_guard": "laptop-13"
+  },
+  {
+    "id": "guard-05",
+    "question": "What's the maximum RAM I can buy for a Framework Laptop 12?",
+    "reference_answer": "Ask whether it has a 13th Gen Intel Core or an Intel Core Series 3 processor.",
+    "kind": "clarify",
+    "expected_guard": "laptop-12"
+  },
+  {
+    "id": "guard-06",
+    "question": "Which BIOS package should I download for my Framework 16 before an upgrade?",
+    "reference_answer": "Ask which AMD Ryzen configuration is installed before choosing a BIOS package.",
+    "kind": "clarify",
+    "expected_guard": "laptop-16"
+  },
+  {
+    "id": "guard-07",
+    "question": "Will that Pro component fit in my regular Framework 13 without buying a kit?",
+    "reference_answer": "Ask which Framework Laptop 13 Pro part the user means.",
+    "kind": "clarify",
+    "expected_guard": "part"
+  },
+  {
+    "id": "guard-08",
+    "question": "Which SSD should I order for my Framework laptop?",
+    "reference_answer": "Ask which Framework laptop model and processor or mainboard generation the user has.",
+    "kind": "clarify",
+    "expected_guard": "model"
+  },
+  {
+    "id": "model-01",
+    "question": "I have the Ryzen AI 300 edition of Framework Laptop 13 Pro. What RAM module format should I look for?",
+    "reference_answer": "AMD Ryzen AI 300 uses DDR5 SO-DIMM memory.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-02",
+    "question": "For a Framework Laptop 13 Pro with Intel Core Ultra Series 3, what NVMe SSD size and PCIe generation are documented?",
+    "reference_answer": "M.2 2280 PCIe 5.0 NVMe SSD.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-03",
+    "question": "What storage generation and physical SSD format does the Framework Laptop 13 Pro with Ryzen AI 300 specify?",
+    "reference_answer": "M.2 2280 PCIe 4.0.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-04",
+    "question": "For Framework Laptop 12 with 13th Gen Intel Core, what is the documented maximum capacity of its single RAM stick and the native memory speed?",
+    "reference_answer": "One DDR5 SO-DIMM, up to 48 GB at DDR5-5200.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-05",
+    "question": "Is DDR5-5600 SO-DIMM the right match for Framework Laptop 13 with Intel Core Ultra Series 1?",
+    "reference_answer": "Yes, DDR5-5600 SO-DIMM is documented as compatible.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-06",
+    "question": "I'm keeping my Framework Laptop 13 with 12th Gen Intel Core. Is DDR5 an option, and what should I use?",
+    "reference_answer": "Use DDR4-3200 rather than DDR5 for that generation.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-07",
+    "question": "Can I move a spare 80 mm M.2 NVMe SSD into a Framework Laptop 12, or do I need a different size?",
+    "reference_answer": "The laptop has an M.2 2230 NVMe slot, so an 80 mm M.2 2280 SSD does not fit.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-08",
+    "question": "Does the Framework Laptop 16 Dual M.2 Adapter need an interposer, and is one guaranteed to be in the box?",
+    "reference_answer": "It needs a Graphics Module Interposer. It may be included, so do not claim it is guaranteed.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-09",
+    "question": "I want the 13 Pro battery in my Framework Laptop 13 without replacing my mainboard. Which update kit should I order?",
+    "reference_answer": "Use the Bottom Cover Upgrade Kit, which allows the existing Laptop 13 mainboard to be retained.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-10",
+    "question": "My Framework Laptop 13 is not a Pro. What kit adds the newer Pro haptic touchpad?",
+    "reference_answer": "Use the Framework Laptop 13 Pro Input Cover Kit.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-11",
+    "question": "In the Framework Laptop 13 Touchpad Cable Fix Guide, what step disconnects the cable?",
+    "reference_answer": "Step 5.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-12",
+    "question": "What setup time does the Ubuntu 24.04 LTS guide give for the Framework Laptop 13 Pro?",
+    "reference_answer": "15–25 minutes.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-13",
+    "question": "How long is the procedure in the standard Framework Laptop 13 Webcam Replacement Guide?",
+    "reference_answer": "5–10 minutes for the standard Laptop 13.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-14",
+    "question": "How long does Framework budget for replacing the hinge on a Laptop 12?",
+    "reference_answer": "60–120 minutes.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-15",
+    "question": "Does the replacement mainboard for Framework Laptop 16 already have a heatsink, and what do I move over?",
+    "reference_answer": "The heatsink comes installed. Transfer RAM, storage, and the Wi-Fi module according to the guide.",
+    "kind": "documented"
+  },
+  {
+    "id": "model-16",
+    "question": "AMD Ryzen AI 300",
+    "reference_answer": "Use DDR5 SO-DIMM for Framework Laptop 13 Pro with AMD Ryzen AI 300.",
+    "kind": "documented",
+    "previous_question": "I'm buying a memory module for a Framework Laptop 13 Pro. What form factor do I need?"
+  }
+]

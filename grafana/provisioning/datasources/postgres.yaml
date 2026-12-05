@@ -1,0 +1,15 @@
+apiVersion: 1
+datasources:
+  - name: Framework PostgreSQL
+    uid: framework-postgres
+    type: postgres
+    url: postgres:5432
+    user: framework_grafana
+    isDefault: true
+    editable: false
+    jsonData:
+      database: framework
+      sslmode: disable
+      postgresVersion: 1700
+    secureJsonData:
+      password: $GRAFANA_DB_PASSWORD
