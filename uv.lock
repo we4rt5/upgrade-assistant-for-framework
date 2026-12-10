@@ -3266,7 +3266,7 @@ wheels = [
 ]
 
 [[package]]
-name = "zoomcamp"
+name = "framework-upgrade-assistant"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

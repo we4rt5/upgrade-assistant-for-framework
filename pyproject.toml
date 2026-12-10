@@ -1,7 +1,7 @@
 [project]
-name = "zoomcamp"
+name = "framework-upgrade-assistant"
 version = "0.1.0"
-description = "Add your description here"
+description = "RAG assistant that answers Framework laptop upgrade questions with cited sources"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
